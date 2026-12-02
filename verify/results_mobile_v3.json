@@ -1,0 +1,96 @@
+{
+ "name": "mobile-suite-v3",
+ "FRESH LOAD -> menu": {
+  "pass": true,
+  "detail": "{'state': 'menu', 'lane': 1, 'x': 0, 'speed': 12, 'dist': 0, 'energy': 0, 'met': True}"
+ },
+ "VIEWPORT 390x844 PORTRAIT": {
+  "pass": true,
+  "detail": "{'vw': 390, 'vh': 844, 'portrait': True, 'ar': 2.16, 'sw': 390}"
+ },
+ "TALL-PHONE CAMERA BRANCH": {
+  "pass": true,
+  "detail": "aspect 2.16"
+ },
+ "NO OVERFLOW": {
+  "pass": true,
+  "detail": "390"
+ },
+ "BOOT ERRORS EMPTY": {
+  "pass": true,
+  "detail": "[]"
+ },
+ "shots": {
+  "menu_mobile": "/opt/data/skyline-sprint-v2/verify/menu_mobile.png",
+  "over_mobile": "/opt/data/skyline-sprint-v2/verify/over_mobile.png"
+ },
+ "START BTN IN VIEWPORT": {
+  "pass": true,
+  "detail": "[39, 448, 312, 54]"
+ },
+ "TAP START (trusted touch; audio unlocked)": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'lane': 1, 'x': 0, 'speed': 12.01, 'dist': 0.6, 'energy': 0, 'met': True}"
+ },
+ "SWIPE LEFT -> LANE 0 (settled)": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'lane': 0, 'x': -2.09, 'speed': 12.32, 'dist': 14.6, 'energy': 0, 'met': True}"
+ },
+ "TAP RIGHT -> LANE 1 (settled)": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'lane': 1, 'x': -0.11, 'speed': 12.46, 'dist': 20.8, 'energy': 0, 'met': True}"
+ },
+ "TAP LEFT -> LANE 0 (settled)": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'lane': 0, 'x': -2.09, 'speed': 12.59, 'dist': 27, 'energy': 0, 'met': True}"
+ },
+ "TAP RIGHT -> LANE 1": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'lane': 1, 'x': -0.66, 'speed': 12.69, 'dist': 31.5, 'energy': 0, 'met': True}"
+ },
+ "RING PICKUP +1 (deterministic)": {
+  "pass": true,
+  "detail": "clean={'met': True, 'z': -55} e=0->wait"
+ },
+ "COLLISION -> GAME OVER (deterministic, lane 1)": {
+  "pass": true,
+  "detail": "clean={'met': True, 'z': -55}"
+ },
+ "GAME-OVER OVERLAY VISIBLE": {
+  "pass": true,
+  "detail": "{'state': 'over', 'lane': 1, 'x': 0, 'speed': 13.22, 'dist': 55.4, 'energy': 1, 'met': True}"
+ },
+ "BEST >0 + PERSISTED": {
+  "pass": true,
+  "detail": "best=74 ls=74"
+ },
+ "GAME-OVER CARD FITS 390x844": {
+  "pass": true,
+  "detail": "{'x': 20, 'w': 350, 'bottom': 552, 'within': True}"
+ },
+ "TAP-ANYWHERE RESTART (fixed)": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'lane': 1, 'x': 0, 'speed': 12.03, 'dist': 1.2, 'energy': 0, 'met': True}"
+ },
+ "PAUSE BUTTON (touch)": {
+  "pass": true,
+  "detail": "{'state': 'paused', 'lane': 1, 'x': 0, 'speed': 12.13, 'dist': 6, 'energy': 0, 'met': True}"
+ },
+ "RESUME (touch)": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'lane': 1, 'x': 0, 'speed': 12.15, 'dist': 6.6, 'energy': 0, 'met': True}"
+ },
+ "HUD IN BOUNDS (playing)": {
+  "pass": true,
+  "detail": "{'sw': 390, 'hudR': 390, 'speedTop': 807}"
+ },
+ "WORLD PROGRESSES (rAF)": {
+  "pass": true,
+  "detail": "7.2 -> 8.5"
+ },
+ "FINAL ERRORS EMPTY": {
+  "pass": true,
+  "detail": "[]"
+ },
+ "fails": 0
+}

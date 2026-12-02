@@ -514,7 +514,7 @@ function die(){
   if(nb){best=s;try{localStorage.setItem(KEY_BEST,String(best));}catch{}}
   ui.best.textContent='BEST '+best;
   ui.fscore.textContent=s;
-  ui.fmeta.innerHTML=`${Math.floor(dist)}m · ${energy} rings · best ${best}`;
+  ui.fmeta.innerHTML=`${Math.floor(dist)}m · ${energy} ${energy===1?'ring':'rings'} · best ${best}`;
   ui.newBest.style.display=nb?'block':'none';
   setTimeout(()=>{if(mode==='over')ui.over.classList.remove('off');},500);
 }
